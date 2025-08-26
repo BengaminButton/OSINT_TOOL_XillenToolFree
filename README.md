@@ -66,7 +66,7 @@ valeria@test.com
 ## 📦 Установка
 
 ### Быстрый старт
-1. **Скачайте** `XillenTool.exe`
+1. **Скачайте** `XillenTool.exe` из [Releases](https://github.com/BengaminButton/OSINT_TOOL_XillenToolFree/releases/tag/1.0)
 2. **Запустите** файл
 3. **Начните поиск** - всё готово!
 
